@@ -1,0 +1,24 @@
+{
+  "region": {
+    "prefix": "region",
+    "body": [
+      "#region $1",
+      "",
+      "#endregion"
+    ]
+  },
+
+  "todo": {
+    "prefix": "todo",
+    "body": [
+      "// TODO: $1"
+    ]
+  },
+
+  "log": {
+    "prefix": "log",
+    "body": [
+      "console.log($1);"
+    ]
+  }
+}

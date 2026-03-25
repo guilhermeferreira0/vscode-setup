@@ -1,0 +1,20 @@
+{
+  "extensions": [
+    {
+      "id": "miguelsolorio.min-theme",
+      "version": "latest"
+    },
+    {
+      "id": "symbols.symbols",
+      "version": "latest"
+    },
+    {
+      "id": "bradlc.vscode-tailwindcss",
+      "version": "latest"
+    },
+    {
+      "id": "robbowen.tailwind-config-viewer",
+      "version": "latest"
+    }
+  ]
+}
